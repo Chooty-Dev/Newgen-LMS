@@ -6,7 +6,7 @@ A comprehensive education management platform built for modern learning centers.
 
 ## 1. System Architecture & Tech Stack
 
-- **Framework**: Next.js 16 (App Router), React 19, TypeScript (Strict Mode)
+- **Framework**: Next.js 16, React 19, TypeScript
 - **Styling**: Tailwind CSS v4 (`@theme inline`), customized shadcn/ui component system
 - **Design System**: Strict 4-tone monochromatic purple palette (Dark: `#635985`, `#443C68`, `#393053`, `#18122B`; Light: `#DBD8E3`, `#5C5470`, `#352F44`, `#2A2438`). No arbitrary hex codes or default Tailwind hues in components.
 - **Typography**: Poppins font everywhere via `next/font/google` (`tabular-nums` for numbers; no monospace fonts).
